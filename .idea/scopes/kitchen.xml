@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+  <scope name="kitchen" pattern="file[microservice-apis]:kitchen//*||file[microservice-apis]:.idea//*||file:.gitignore||file:README.md" />
+</component>

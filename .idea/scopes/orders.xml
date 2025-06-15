@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+  <scope name="orders" pattern="file[microservice-apis]:orders//*||file[microservice-apis]:.idea//*||file:.gitignore||file:README.md" />
+</component>
