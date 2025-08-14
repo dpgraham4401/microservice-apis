@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+#  kitchen:
+#    build: ./kitchen
+#    ports:
+#      - "5000:5000"
+#    restart: unless-stopped
+  orders:
+    build: ./orders
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
